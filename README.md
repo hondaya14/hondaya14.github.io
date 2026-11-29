@@ -26,6 +26,8 @@ bun eslint .
 
 ## Build
 
+`bun install` applies the checked-in Next.js font loader patch for [extensionless Google Fonts URLs](https://github.com/vercel/next.js/pull/100158). Run `bun run test:font-loader` to check this behavior without network access. Remove the patch when upgrading to a Next.js release that includes the upstream fix.
+
 Generating the production build also creates the RSS feed and sitemap:
 
 ```bash

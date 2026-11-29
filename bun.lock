@@ -50,6 +50,9 @@
       },
     },
   },
+  "patchedDependencies": {
+    "next@15.5.2": "patches/next@15.5.2.patch",
+  },
   "packages": {
     "@acemir/cssom": ["@acemir/cssom@0.9.23", "", {}, "sha512-2kJ1HxBKzPLbmhZpxBiTZggjtgCwKg1ma5RHShxvd6zgqhDEdEkzpiwe7jLkI2p2BrZvFCXIihdoMkl1H39VnA=="],
 

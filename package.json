@@ -7,6 +7,7 @@
     "build": "bun run copy-thumbnails && bun run gen-rss && bun run gen-sitemap && next build",
     "start": "next start",
     "lint": "next lint",
+    "test:font-loader": "node script/check-font-loader.mjs",
     "format": "prettier --write \"**/*.{js,jsx,ts,tsx,md,mdx,json,css,scss,html}\"",
     "gen-rss": "bun run script/generate-rss.ts",
     "gen-sitemap": "bun run script/generate-sitemap.ts",
@@ -55,5 +56,8 @@
     "prettier": "^3.6.2",
     "tailwindcss": "^4.1.17",
     "typescript": "^5.9.3"
+  },
+  "patchedDependencies": {
+    "next@15.5.2": "patches/next@15.5.2.patch"
   }
 }
